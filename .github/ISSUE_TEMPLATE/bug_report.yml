@@ -1,0 +1,28 @@
+name: Bug report
+about: Create a report to help us improve
+title: ''
+labels: bug
+assignees: Anthony01M
+body:
+  - type: markdown
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+  - type: markdown
+    id: reproduction
+    attributes:
+      label: How to Reproduce
+      description: Please describe, in details, how to reporduce the bug. It is recommended you provide the steps.
+  - type: markdown
+    id: behavior
+    attributes:
+      label: Expected Behavior
+      description: A clear and concise description of what you expected to happen.
+  - type: upload
+    id: screenshot
+    attributes:
+      label: Upload Screenshots
+      description: If applicable, add screenshots to help explain your problem.
+    validations:
+      required: false
