@@ -31,7 +31,7 @@ Send `POST /generate` with a body like this:
 See [docs/README.md](docs/README.md) for the docs index and [docs/fields.md](docs/fields.md) for the full field list.
 
 ## License
-This project is licensed under a non-commercial attribution license. You may use, modify, and share it for non-commercial purposes only if you keep credit to the author and this notice. Commercial use requires permission.
+This project is licensed under the AGPL-3.0 License. See [LICENSE](LICENSE) for details.
 
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution notes.
